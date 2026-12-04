@@ -2358,6 +2358,17 @@
     "BNBUSDT": 506.35,
     "SOLUSDT": 67.66
    }
+  },
+  {
+   "run": "2026-12-05 00:01:23 UTC+0800",
+   "bar": "actions",
+   "equity": 93.9774,
+   "prices": {
+    "BTCUSDT": 51097.73,
+    "ETHUSDT": 1556.16,
+    "BNBUSDT": 497.77,
+    "SOLUSDT": 64.14
+   }
   }
  ],
  "halted": false,
@@ -2366,7 +2377,7 @@
   "ETHUSDT": 1792861200000,
   "BNBUSDT": 1792861200000
  },
- "updated": "2026-12-04 15:15:46 UTC+0800",
+ "updated": "2026-12-05 00:01:23 UTC+0800",
  "mode": "GitHub Actions, every ~5 min",
  "cooldown_until": {
   "BTCUSDT": 1793608873.5091162,
@@ -2374,40 +2385,40 @@
   "SOLUSDT": 1796000480.7540698
  },
  "last_prices": {
-  "BTCUSDT": 51196.2,
-  "ETHUSDT": 1556.17,
-  "BNBUSDT": 506.35,
-  "SOLUSDT": 67.66
+  "BTCUSDT": 51097.73,
+  "ETHUSDT": 1556.16,
+  "BNBUSDT": 497.77,
+  "SOLUSDT": 64.14
  },
  "last_equity": 93.9774,
- "ticks": 4798,
+ "ticks": 4799,
  "hold_entered": true,
  "day": "2026-10-27",
  "day_start_equity": 99.8051608087808,
  "scan": {
   "BTCUSDT": {
-   "rsi": 32.4,
-   "note": "RSI14 32.4 outside (50, 75)",
-   "time": "2026-12-04 15:15:46 UTC+0800",
-   "price": 51196.2
+   "rsi": 39.34,
+   "note": "RSI14 39.3 outside (50, 75)",
+   "time": "2026-12-05 00:01:23 UTC+0800",
+   "price": 51097.73
   },
   "ETHUSDT": {
-   "rsi": 39.66,
-   "note": "RSI14 39.7 outside (50, 75)",
-   "time": "2026-12-04 15:15:46 UTC+0800",
-   "price": 1556.17
+   "rsi": 42.08,
+   "note": "RSI14 42.1 outside (50, 75)",
+   "time": "2026-12-05 00:01:23 UTC+0800",
+   "price": 1556.16
   },
   "BNBUSDT": {
-   "rsi": 36.32,
+   "rsi": 36.26,
    "note": "RSI14 36.3 outside (50, 75)",
-   "time": "2026-12-04 15:15:46 UTC+0800",
-   "price": 506.35
+   "time": "2026-12-05 00:01:23 UTC+0800",
+   "price": 497.77
   },
   "SOLUSDT": {
-   "rsi": 46.77,
-   "note": "RSI14 46.8 outside (50, 75)",
-   "time": "2026-12-04 15:15:46 UTC+0800",
-   "price": 67.66
+   "rsi": 31.61,
+   "note": "RSI14 31.6 outside (50, 75)",
+   "time": "2026-12-05 00:01:23 UTC+0800",
+   "price": 64.14
   }
  },
  "day_log": [
@@ -2424,7 +2435,7 @@
    "target_hit": false
   }
  ],
- "last_tick_ms": 1796368546579,
+ "last_tick_ms": 1796400083764,
  "last_key": {
   "BNBUSDT": "SELLATR STOP hit between ticks: #m bar #-#-# #:#:# UTC+# low # <= stop #",
   "SCAN": "FLATno eligible uptrend: BTCUSDT: RSI# # outside (#, #); ETHUSDT: RSI# # outside (#, #); BNBUSDT: RSI# # outside (#, #); SOLUSDT: RSI# # outside (#, #)",
