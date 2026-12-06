@@ -325,3 +325,4 @@
 2026-12-05 12:15:43 UTC+0800 tick equity 93.9774 cash 93.9774 pos [] src https://data-api.binance.vision 
 2026-12-05 21:27:16 UTC+0800 tick equity 93.9774 cash 93.9774 pos [] src https://data-api.binance.vision 
 2026-12-06 05:24:33 UTC+0800 tick equity 93.9774 cash 93.9774 pos [] src https://data-api.binance.vision 
+2026-12-06 10:30:50 UTC+0800 tick equity 93.9774 cash 93.9774 pos [] src https://data-api.binance.vision  | SCAN FLAT: no eligible uptrend: SOLUSDT: not eligible (EMA20<=EMA50), RSI 57.4 ok; BTCUSDT: RSI14 44.9 outside (50, 75); ETHUSDT: RSI14 48.6 outside (50, 75); BNBUSDT: RSI14 48.6 outside (50, 75)
