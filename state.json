@@ -3072,6 +3072,17 @@
     "BNBUSDT": 459.0,
     "SOLUSDT": 59.92
    }
+  },
+  {
+   "run": "2026-12-25 07:44:58 UTC+0800",
+   "bar": "actions",
+   "equity": 95.0041,
+   "prices": {
+    "BTCUSDT": 49320.91,
+    "ETHUSDT": 1563.12,
+    "BNBUSDT": 463.7,
+    "SOLUSDT": 61.33
+   }
   }
  ],
  "halted": false,
@@ -3080,7 +3091,7 @@
   "ETHUSDT": 1792861200000,
   "BNBUSDT": 1792861200000
  },
- "updated": "2026-12-25 03:35:09 UTC+0800",
+ "updated": "2026-12-25 07:44:58 UTC+0800",
  "mode": "GitHub Actions, every ~5 min",
  "cooldown_until": {
   "BTCUSDT": 1793608873.5091162,
@@ -3088,40 +3099,40 @@
   "SOLUSDT": 1796000480.7540698
  },
  "last_prices": {
-  "BTCUSDT": 48475.95,
-  "ETHUSDT": 1538.42,
-  "BNBUSDT": 459.0,
-  "SOLUSDT": 59.92
+  "BTCUSDT": 49320.91,
+  "ETHUSDT": 1563.12,
+  "BNBUSDT": 463.7,
+  "SOLUSDT": 61.33
  },
- "last_equity": 94.0602,
- "ticks": 4861,
+ "last_equity": 95.0041,
+ "ticks": 4862,
  "hold_entered": true,
  "day": "2026-10-27",
  "day_start_equity": 99.8051608087808,
  "scan": {
   "BTCUSDT": {
-   "rsi": 55.41,
+   "rsi": 65.04,
    "note": "not evaluated while holding",
-   "time": "2026-12-25 03:35:09 UTC+0800",
-   "price": 48475.95
+   "time": "2026-12-25 07:44:58 UTC+0800",
+   "price": 49320.91
   },
   "ETHUSDT": {
-   "rsi": 44.84,
+   "rsi": 56.61,
    "note": "not evaluated while holding",
-   "time": "2026-12-25 03:35:09 UTC+0800",
-   "price": 1538.42
+   "time": "2026-12-25 07:44:58 UTC+0800",
+   "price": 1563.12
   },
   "BNBUSDT": {
-   "rsi": 49.07,
+   "rsi": 58.03,
    "note": "holding",
-   "time": "2026-12-25 03:35:09 UTC+0800",
-   "price": 459.0
+   "time": "2026-12-25 07:44:58 UTC+0800",
+   "price": 463.7
   },
   "SOLUSDT": {
-   "rsi": 48.69,
+   "rsi": 63.14,
    "note": "not evaluated while holding",
-   "time": "2026-12-25 03:35:09 UTC+0800",
-   "price": 59.92
+   "time": "2026-12-25 07:44:58 UTC+0800",
+   "price": 61.33
   }
  },
  "day_log": [
@@ -3138,7 +3149,7 @@
    "target_hit": false
   }
  ],
- "last_tick_ms": 1798140909340,
+ "last_tick_ms": 1798155898466,
  "last_key": {
   "BNBUSDT": "HOLDtrend intact, trailing stop #",
   "SCAN": "FLATno eligible uptrend: BTCUSDT: not eligible (mom#<=# & no #-bar breakout), RSI # ok; ETHUSDT: not eligible (mom#<=# & no #-bar breakout), RSI # ok; BNBUSDT: not eligible (mom#<=# & no #-bar breakout), RSI # ok; SOLUSDT: not eligible (mom#<=# & no #-bar breakout), RSI # ok",

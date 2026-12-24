@@ -383,3 +383,4 @@
 2026-12-24 13:57:03 UTC+0800 tick equity 93.8393 cash 1.8795 pos ['BNBUSDT'] src https://data-api.binance.vision  | BNBUSDT BUY: strongest uptrend: EMA20>50, close>EMA20, mom24 +1.94%, close>24-bar high 456.5000, RSI 64.3 in filter range [forming bar + live price]
 2026-12-24 21:19:34 UTC+0800 tick equity 95.1849 cash 1.8795 pos ['BNBUSDT'] src https://data-api.binance.vision  | BNBUSDT HOLD: trend intact, trailing stop 455.5576
 2026-12-25 03:35:14 UTC+0800 tick equity 94.0602 cash 1.8795 pos ['BNBUSDT'] src https://data-api.binance.vision 
+2026-12-25 07:45:04 UTC+0800 tick equity 95.0041 cash 1.8795 pos ['BNBUSDT'] src https://data-api.binance.vision 
