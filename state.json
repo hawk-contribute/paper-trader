@@ -1,18 +1,7 @@
 {
  "strategy": "trend_aggr",
- "cash": 1.8795475456437316,
- "positions": {
-  "BNBUSDT": {
-   "qty": 0.20082933398294636,
-   "entry": 458.12895,
-   "cost": 92.09782973654308,
-   "t": 1798091819650,
-   "bars": 0,
-   "stop": 463.34860980520784,
-   "trail_mult": 3.0,
-   "max_bars": null
-  }
- },
+ "cash": 94.79400579268042,
+ "positions": {},
  "trades": [
   {
    "t": 1792865315611,
@@ -133,6 +122,18 @@
    "usdt": 92.09782973654308,
    "fee": 0.09209782973654308,
    "reason": "strongest uptrend: EMA20>50, close>EMA20, mom24 +1.94%, close>24-bar high 456.5000, RSI 64.3 in filter range [forming bar + live price]"
+  },
+  {
+   "t": 1798219707702,
+   "sym": "BNBUSDT",
+   "side": "SELL",
+   "price": 463.11693550030526,
+   "qty": 0.20082933398294636,
+   "usdt": 92.91445824703669,
+   "fee": 0.09300746571274944,
+   "pnl": 0.8166285104936151,
+   "pnl_pct": 0.8866968014660923,
+   "reason": "ATR STOP hit between ticks: 5m bar 2026-12-25 23:45:00 UTC+0800 low 463.0000 <= stop 463.3486"
   }
  ],
  "equity_history": [
@@ -3105,6 +3106,17 @@
     "BNBUSDT": 473.9,
     "SOLUSDT": 62.4
    }
+  },
+  {
+   "run": "2026-12-26 01:28:27 UTC+0800",
+   "bar": "actions",
+   "equity": 94.794,
+   "prices": {
+    "BTCUSDT": 49466.06,
+    "ETHUSDT": 1570.79,
+    "BNBUSDT": 465.5,
+    "SOLUSDT": 60.88
+   }
   }
  ],
  "halted": false,
@@ -3113,48 +3125,48 @@
   "ETHUSDT": 1792861200000,
   "BNBUSDT": 1792861200000
  },
- "updated": "2026-12-25 18:55:26 UTC+0800",
+ "updated": "2026-12-26 01:28:27 UTC+0800",
  "mode": "GitHub Actions, every ~5 min",
  "cooldown_until": {
   "BTCUSDT": 1793608873.5091162,
-  "BNBUSDT": 1793144847.6761,
+  "BNBUSDT": 1798220607.7020674,
   "SOLUSDT": 1796000480.7540698
  },
  "last_prices": {
-  "BTCUSDT": 50492.88,
-  "ETHUSDT": 1616.24,
-  "BNBUSDT": 473.9,
-  "SOLUSDT": 62.4
+  "BTCUSDT": 49466.06,
+  "ETHUSDT": 1570.79,
+  "BNBUSDT": 465.5,
+  "SOLUSDT": 60.88
  },
- "last_equity": 97.0526,
- "ticks": 4864,
+ "last_equity": 94.794,
+ "ticks": 4865,
  "hold_entered": true,
  "day": "2026-10-27",
  "day_start_equity": 99.8051608087808,
  "scan": {
   "BTCUSDT": {
-   "rsi": 75.89,
-   "note": "not evaluated while holding",
-   "time": "2026-12-25 18:55:26 UTC+0800",
-   "price": 50492.88
+   "rsi": 51.84,
+   "note": "not eligible (close<=EMA20 & mom24<=0 & no 24-bar breakout), RSI 51.8 ok",
+   "time": "2026-12-26 01:28:27 UTC+0800",
+   "price": 49466.06
   },
   "ETHUSDT": {
-   "rsi": 75.55,
-   "note": "not evaluated while holding",
-   "time": "2026-12-25 18:55:26 UTC+0800",
-   "price": 1616.24
+   "rsi": 48.14,
+   "note": "RSI14 48.1 outside (50, 75)",
+   "time": "2026-12-26 01:28:27 UTC+0800",
+   "price": 1570.79
   },
   "BNBUSDT": {
-   "rsi": 72.61,
-   "note": "holding",
-   "time": "2026-12-25 18:55:26 UTC+0800",
-   "price": 473.9
+   "rsi": 49.43,
+   "note": "RSI14 49.4 outside (50, 75)",
+   "time": "2026-12-26 01:28:27 UTC+0800",
+   "price": 465.5
   },
   "SOLUSDT": {
-   "rsi": 71.58,
-   "note": "not evaluated while holding",
-   "time": "2026-12-25 18:55:26 UTC+0800",
-   "price": 62.4
+   "rsi": 44.58,
+   "note": "RSI14 44.6 outside (50, 75)",
+   "time": "2026-12-26 01:28:27 UTC+0800",
+   "price": 60.88
   }
  },
  "day_log": [
@@ -3171,10 +3183,10 @@
    "target_hit": false
   }
  ],
- "last_tick_ms": 1798196126852,
+ "last_tick_ms": 1798219707702,
  "last_key": {
-  "BNBUSDT": "HOLDtrend intact, trailing stop #",
-  "SCAN": "FLATno eligible uptrend: BTCUSDT: not eligible (mom#<=# & no #-bar breakout), RSI # ok; ETHUSDT: not eligible (mom#<=# & no #-bar breakout), RSI # ok; BNBUSDT: not eligible (mom#<=# & no #-bar breakout), RSI # ok; SOLUSDT: not eligible (mom#<=# & no #-bar breakout), RSI # ok",
+  "BNBUSDT": "SELLATR STOP hit between ticks: #m bar #-#-# #:#:# UTC+# low # <= stop #",
+  "SCAN": "FLATno eligible uptrend: BTCUSDT: not eligible (close<=EMA# & mom#<=# & no #-bar breakout), RSI # ok; ETHUSDT: RSI# # outside (#, #); BNBUSDT: RSI# # outside (#, #); SOLUSDT: RSI# # outside (#, #)",
   "SOLUSDT": "SELLATR STOP hit between ticks: #m bar #-#-# #:#:# UTC+# low # <= stop #",
   "BTCUSDT": "SELLATR STOP hit between ticks: #m bar #-#-# #:#:# UTC+# low # <= stop #"
  },
