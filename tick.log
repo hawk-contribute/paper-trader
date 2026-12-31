@@ -411,3 +411,4 @@
 2026-12-31 11:10:17 UTC+0800 tick equity 95.3144 cash 1.8682 pos ['BTCUSDT'] src https://data-api.binance.vision  | BTCUSDT HOLD: trend intact, trailing stop 49307.7483
 2026-12-31 18:46:12 UTC+0800 tick equity 95.5719 cash 1.8682 pos ['BTCUSDT'] src https://data-api.binance.vision 
 2027-01-01 02:15:33 UTC+0800 tick equity 92.8445 cash 92.8445 pos [] src https://data-api.binance.vision  | BTCUSDT SELL: ATR STOP hit between ticks: 5m bar 2027-01-01 00:05:00 UTC+0800 low 49397.5900 <= stop 49576.8190 | SCAN FLAT: no eligible uptrend: BTCUSDT: RSI14 36.5 outside (50, 75); ETHUSDT: RSI14 37.2 outside (50, 75); BNBUSDT: RSI14 38.3 outside (50, 75); SOLUSDT: RSI14 40.7 outside (50, 75)
+2027-01-01 07:41:14 UTC+0800 tick equity 92.8445 cash 92.8445 pos [] src https://data-api.binance.vision 
