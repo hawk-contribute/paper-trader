@@ -1,18 +1,7 @@
 {
  "strategy": "trend_aggr",
- "cash": 1.868185277534721,
- "positions": {
-  "BTCUSDT": {
-   "qty": 0.0018378138172224193,
-   "entry": 49759.95754499999,
-   "cost": 91.54107859920116,
-   "t": 1798671008184,
-   "bars": 0,
-   "stop": 49576.818975414346,
-   "trail_mult": 3.0,
-   "max_bars": null
-  }
- },
+ "cash": 92.84452431657688,
+ "positions": {},
  "trades": [
   {
    "t": 1792865315611,
@@ -177,6 +166,18 @@
    "usdt": 91.54107859920116,
    "fee": 0.09154107859920116,
    "reason": "strongest uptrend: EMA20>50, close>EMA20, mom24 +3.28%, close>24-bar high 49249.9900, RSI 68.0 in filter range [forming bar + live price]"
+  },
+  {
+   "t": 1798740927942,
+   "sym": "BTCUSDT",
+   "side": "SELL",
+   "price": 49552.030565926645,
+   "qty": 0.0018378138172224193,
+   "usdt": 90.97633903904216,
+   "fee": 0.09106740644548765,
+   "pnl": -0.5647395601589977,
+   "pnl_pct": -0.6169247389269084,
+   "reason": "ATR STOP hit between ticks: 5m bar 2027-01-01 00:05:00 UTC+0800 low 49397.5900 <= stop 49576.8190"
   }
  ],
  "equity_history": [
@@ -3413,6 +3414,17 @@
     "BNBUSDT": 474.9,
     "SOLUSDT": 60.86
    }
+  },
+  {
+   "run": "2027-01-01 02:15:27 UTC+0800",
+   "bar": "actions",
+   "equity": 92.8445,
+   "prices": {
+    "BTCUSDT": 49132.46,
+    "ETHUSDT": 1583.62,
+    "BNBUSDT": 462.0,
+    "SOLUSDT": 59.47
+   }
   }
  ],
  "halted": false,
@@ -3421,49 +3433,49 @@
   "ETHUSDT": 1792861200000,
   "BNBUSDT": 1792861200000
  },
- "updated": "2026-12-31 18:46:08 UTC+0800",
+ "updated": "2027-01-01 02:15:27 UTC+0800",
  "mode": "GitHub Actions, every ~5 min",
  "cooldown_until": {
-  "BTCUSDT": 1793608873.5091162,
+  "BTCUSDT": 1798741827.9420843,
   "BNBUSDT": 1798220607.7020674,
   "SOLUSDT": 1796000480.7540698,
   "ETHUSDT": 1798387926.9177477
  },
  "last_prices": {
-  "BTCUSDT": 50986.53,
-  "ETHUSDT": 1634.92,
-  "BNBUSDT": 474.9,
-  "SOLUSDT": 60.86
+  "BTCUSDT": 49132.46,
+  "ETHUSDT": 1583.62,
+  "BNBUSDT": 462.0,
+  "SOLUSDT": 59.47
  },
- "last_equity": 95.5719,
- "ticks": 4888,
+ "last_equity": 92.8445,
+ "ticks": 4889,
  "hold_entered": true,
  "day": "2026-10-27",
  "day_start_equity": 99.8051608087808,
  "scan": {
   "BTCUSDT": {
-   "rsi": 65.18,
-   "note": "holding",
-   "time": "2026-12-31 18:46:08 UTC+0800",
-   "price": 50986.53
+   "rsi": 36.45,
+   "note": "RSI14 36.5 outside (50, 75)",
+   "time": "2027-01-01 02:15:27 UTC+0800",
+   "price": 49132.46
   },
   "ETHUSDT": {
-   "rsi": 64.59,
-   "note": "not evaluated while holding",
-   "time": "2026-12-31 18:46:08 UTC+0800",
-   "price": 1634.92
+   "rsi": 37.19,
+   "note": "RSI14 37.2 outside (50, 75)",
+   "time": "2027-01-01 02:15:27 UTC+0800",
+   "price": 1583.62
   },
   "BNBUSDT": {
-   "rsi": 64.95,
-   "note": "not evaluated while holding",
-   "time": "2026-12-31 18:46:08 UTC+0800",
-   "price": 474.9
+   "rsi": 38.29,
+   "note": "RSI14 38.3 outside (50, 75)",
+   "time": "2027-01-01 02:15:27 UTC+0800",
+   "price": 462.0
   },
   "SOLUSDT": {
-   "rsi": 55.74,
-   "note": "not evaluated while holding",
-   "time": "2026-12-31 18:46:08 UTC+0800",
-   "price": 60.86
+   "rsi": 40.75,
+   "note": "RSI14 40.7 outside (50, 75)",
+   "time": "2027-01-01 02:15:27 UTC+0800",
+   "price": 59.47
   }
  },
  "day_log": [
@@ -3480,12 +3492,12 @@
    "target_hit": false
   }
  ],
- "last_tick_ms": 1798713968689,
+ "last_tick_ms": 1798740927942,
  "last_key": {
   "BNBUSDT": "SELLATR STOP hit between ticks: #m bar #-#-# #:#:# UTC+# low # <= stop #",
-  "SCAN": "FLATno eligible uptrend: BTCUSDT: not eligible (no #-bar breakout), RSI # ok; ETHUSDT: not eligible (close<=EMA# & no #-bar breakout), RSI # ok; BNBUSDT: RSI# # outside (#, #); SOLUSDT: RSI# # outside (#, #)",
+  "SCAN": "FLATno eligible uptrend: BTCUSDT: RSI# # outside (#, #); ETHUSDT: RSI# # outside (#, #); BNBUSDT: RSI# # outside (#, #); SOLUSDT: RSI# # outside (#, #)",
   "SOLUSDT": "SELLATR STOP hit between ticks: #m bar #-#-# #:#:# UTC+# low # <= stop #",
-  "BTCUSDT": "HOLDtrend intact, trailing stop #",
+  "BTCUSDT": "SELLATR STOP hit between ticks: #m bar #-#-# #:#:# UTC+# low # <= stop #",
   "ETHUSDT": "SELLATR STOP hit between ticks: #m bar #-#-# #:#:# UTC+# low # <= stop #"
  },
  "price_source": "https://data-api.binance.vision"

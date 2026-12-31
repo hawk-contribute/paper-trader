@@ -303,3 +303,5 @@ run_time,bar_time,symbol,action,reason,fill_price,qty,pnl_usdt
 2026-12-31 01:20:36 UTC+0800,2026-12-31 01:20:31 UTC+0800,SCAN,FLAT,"no eligible uptrend: BTCUSDT: not eligible (no 24-bar breakout), RSI 51.0 ok; ETHUSDT: not eligible (close<=EMA20 & no 24-bar breakout), RSI 51.1 ok; BNBUSDT: RSI14 43.0 outside (50, 75); SOLUSDT: RSI14 42.3 outside (50, 75)",,,
 2026-12-31 06:50:11 UTC+0800,2026-12-31 06:00:00 UTC+0800,BTCUSDT,BUY,"strongest uptrend: EMA20>50, close>EMA20, mom24 +3.28%, close>24-bar high 49249.9900, RSI 68.0 in filter range [forming bar + live price]",49759.957545,0.00183781,
 2026-12-31 11:10:17 UTC+0800,2026-12-31 11:00:00 UTC+0800,BTCUSDT,HOLD,"trend intact, trailing stop 49307.7483",,,
+2027-01-01 02:15:33 UTC+0800,2027-01-01 02:00:00 UTC+0800,BTCUSDT,SELL,ATR STOP hit between ticks: 5m bar 2027-01-01 00:05:00 UTC+0800 low 49397.5900 <= stop 49576.8190,49552.030566,0.00183781,-0.5647
+2027-01-01 02:15:33 UTC+0800,2027-01-01 02:15:27 UTC+0800,SCAN,FLAT,"no eligible uptrend: BTCUSDT: RSI14 36.5 outside (50, 75); ETHUSDT: RSI14 37.2 outside (50, 75); BNBUSDT: RSI14 38.3 outside (50, 75); SOLUSDT: RSI14 40.7 outside (50, 75)",,,
