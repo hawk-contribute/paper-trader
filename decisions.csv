@@ -305,3 +305,4 @@ run_time,bar_time,symbol,action,reason,fill_price,qty,pnl_usdt
 2026-12-31 11:10:17 UTC+0800,2026-12-31 11:00:00 UTC+0800,BTCUSDT,HOLD,"trend intact, trailing stop 49307.7483",,,
 2027-01-01 02:15:33 UTC+0800,2027-01-01 02:00:00 UTC+0800,BTCUSDT,SELL,ATR STOP hit between ticks: 5m bar 2027-01-01 00:05:00 UTC+0800 low 49397.5900 <= stop 49576.8190,49552.030566,0.00183781,-0.5647
 2027-01-01 02:15:33 UTC+0800,2027-01-01 02:15:27 UTC+0800,SCAN,FLAT,"no eligible uptrend: BTCUSDT: RSI14 36.5 outside (50, 75); ETHUSDT: RSI14 37.2 outside (50, 75); BNBUSDT: RSI14 38.3 outside (50, 75); SOLUSDT: RSI14 40.7 outside (50, 75)",,,
+2027-01-01 12:02:41 UTC+0800,2027-01-01 12:02:38 UTC+0800,SCAN,FLAT,"no eligible uptrend: BNBUSDT: not eligible (mom24<=0 & no 24-bar breakout), RSI 50.5 ok; BTCUSDT: RSI14 41.2 outside (50, 75); ETHUSDT: RSI14 45.2 outside (50, 75); SOLUSDT: RSI14 48.7 outside (50, 75)",,,
